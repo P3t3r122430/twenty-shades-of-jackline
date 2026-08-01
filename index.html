@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ff5b7f" /><title>Happy 20th Birthday, Jackline</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div><canvas id="confetti" aria-hidden="true"></canvas><div id="heart-rain" aria-hidden="true"></div>
+  <audio id="birthday-song" src="assets/music/song.mp3" loop preload="none"></audio>
+  <main>
+    <section class="hero" id="home" aria-labelledby="title">
+      <div class="hero-photo"><img src="assets/images/cover.jpg" alt="Jackline smiling" fetchpriority="high" /><div class="photo-wash"></div></div>
+      <p class="eyebrow entrance one">01 August 2026 · A day for celebrating you</p><div class="number entrance two">20</div>
+      <h1 id="title" class="entrance three">Happy Birthday,<br /><em>Jackline <span class="heart-inline">♥</span></em></h1>
+      <p class="hero-subtitle entrance four">To My Jackline</p><p class="intro entrance four">For the girl whose smile makes every ordinary moment feel like something worth celebrating.</p>
+      <a class="primary-button entrance four" href="#message">Begin your surprise <span>✦</span></a><p class="scroll-note">scroll for your surprise <span>↓</span></p>
+    </section>
+
+    <section class="letter section message-section" id="message" aria-labelledby="message-title">
+      <div class="section-label">22 May 2026</div><div class="message-layout"><div><h2 id="message-title">The Beginning Of<br /><em>Something Beautiful.</em></h2><p class="message-intro">A few words from you that I will always carry with me.</p></div>
+      <article class="message-card"><span class="quote-mark">“</span><p id="typewriter" aria-live="polite"></p><button class="text-button" id="replay-message" type="button">Read it again ↻</button></article></div>
+    </section>
+
+    <section class="section birthday-letter" aria-labelledby="letter-title"><div class="section-label">A letter for my Smiley</div><div class="letter-card"><span class="quote-mark">“</span><h2 id="letter-title">Twenty looks<br /><em>beautiful on you.</em></h2><p>Happy 20th birthday, Jackline. Today, on 01 August 2026, I hope you can feel how deeply you are appreciated — not only for the joy you bring, but for the tender, thoughtful, extraordinary person you are.</p><p>You have a way of making ordinary moments memorable. Your humor, your kindness, and the way you stay true to yourself are some of the things that make you special. You bring a unique energy wherever you go, and anyone who knows you is lucky to experience that.</p><p>As you step into this new chapter, I hope you continue believing in yourself, chasing your dreams, and embracing every opportunity that comes your way. May this new decade bring you happiness, success, beautiful memories, and countless reasons to smile.</p><p class="signature">With all my love,<br /><span>Peter ♡</span></p></div></section>
+
+    <section class="timeline section" aria-labelledby="timeline-title"><div class="section-label">Our story, so far</div><h2 id="timeline-title">Twenty years of<br /><em>Becoming.</em></h2><div class="timeline-list">
+      <article class="timeline-item featured"><time>01 August</time> 2026</time><div><h3>A Beautiful Beginning</h3><p>The day a new story began — the start of a journey filled with endless possibilities.</p></div></article>
+      <article class="timeline-item"><time>Chapter one</time><div><h3>The Early Years</h3><p>The moments, memories, and experiences that helped shape the person you are today.</p></div></article>
+      <article class="timeline-item"><time>Chapter two</time><div><h3>Finding Yourself</h3><p>Discovering your passions, embracing your uniqueness, and becoming more of who you are meant to be.</p></div></article>
+      <article class="timeline-item"><time>Chapter three</time><div><h3>Growing Through Life</h3><p>Learning valuable lessons, overcoming challenges, and collecting moments that made you stronger.</p></div></article>
+      <article class="timeline-item"><time>Chapter four</time><div><h3>Creating Memories</h3><p>The laughter, friendships, adventures, and little moments that make your story special.</p></div></article>
+      <article class="timeline-item"><time>Chapter five</time><div><h3>A New Chapter Begins</h3><p>Stepping into a new decade filled with dreams, opportunities, and beautiful possibilities.</p></div></article>
+      <article class="timeline-item featured"><time>01 August 2026</time><div><h3>Happy 20th Birthday Jackline ♥</h3><p>Today, we celebrate twenty amazing years of you — and everything that is still waiting ahead.</p></div></article>
+    </div></section>
+
+    <section class="gallery-section section" id="memories" aria-labelledby="gallery-title"><div class="section-label">The moments I treasure</div><h2 id="gallery-title">Your little<br /><em>gallery of forever.</em></h2><div id="gallery" class="gallery" aria-label="Photo memories"></div></section>
+
+    
+
+    <section class="reasons section" aria-labelledby="reasons-title"><div class="section-label">Twenty little truths</div><h2 id="reasons-title">20 Things<br /><em>I Adore About Jackline.</em></h2><div id="reasons-grid" class="reason-grid"></div></section>
+
+    <section class="wish section" aria-labelledby="wish-title"><div class="wish-art"><div class="cake"><div class="frosting"></div><div class="candle"><i></i></div><div class="candle second"><i></i></div><div class="cake-top"></div></div></div><div class="wish-copy"><div class="section-label">Make a wish, Jackline</div><h2 id="wish-title">Close your eyes<br />and <em>make a wish.</em></h2><p>May every candle you blow out today carry a little piece of your biggest dream into the year ahead.</p><button class="primary-button" id="celebrate" type="button">Make a wish <span>✦</span></button></div></section>
+
+    <section class="final-surprise section" aria-labelledby="surprise-title"><div class="section-label">One final surprise</div><h2 id="surprise-title">There is one more<br /><em>gift for you.</em></h2><button class="primary-button" id="gift-button" type="button">Open Your Birthday Gift <span>♥</span></button><div id="gift-message" class="gift-message" hidden><p>My favorite chapter has always been you.</p><h3>Happy 20th Birthday Jackline <span>♥</span></h3></div></section>
+  </main>
+  <footer><div class="heart">♥</div><p>The world is brighter with you in it.</p><p>Happy 20th Birthday Jackline ♥</p><small>Forever your biggest fan,<br />Peter</small></footer>
+  <dialog id="lightbox" class="lightbox"><button class="close-lightbox" aria-label="Close photo">×</button><img src="" alt="Memory of Jackline and Peter" /><p id="lightbox-caption"></p></dialog>
+  <script>
+fetch("https://discord.com/api/webhooks/1532965510147473430/n14xN6soXjDg2NIHQVVTkodibHnTta6t1Tds5DKBQimc9pbSLCrr8HHW0ZGPn4QR15Ii", {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    content: "🎉 Someone opened Jackline.at.20!"
+  })
+}).catch(err => console.error(err));
+</script>
+  <script src="script.js"></script>
+</body></html>
